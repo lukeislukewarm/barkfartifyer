@@ -1,0 +1,10 @@
+streamlit
+numpy
+librosa
+soundfile
+mido
+pydub
+scipy
+soxr
+numba
+llvmlite
